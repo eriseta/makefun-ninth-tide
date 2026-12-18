@@ -1,0 +1,46 @@
+/* Ninth Tide stage: the canvas is the game; the page just frames it. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #04161f radial-gradient(1100px 700px at 50% 38%, #0d3f4a 0%, #04161f 72%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+}
+
+#table {
+  width: min(1280px, 98vw, calc((100vh - 70px) * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(245, 197, 66, 0.25);
+  cursor: pointer;
+  outline: none;
+}
+
+#table:focus-visible {
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px #f5c542;
+}
+
+.status {
+  margin: 0;
+  max-width: 1100px;
+  text-align: center;
+  color: #cdbfa5;
+  font-size: 15px;
+  font-style: italic;
+}
